@@ -5,7 +5,6 @@ CanSNPer2
     --database <path_to><database_name>               ## CanSNPer2 database file
     --refdir test/references/                         ## directory where references are located if not present see CanSNPer2-download
     --export (export snpfile)                         ## output snpfile
-    --snpfile snptest2.txt                            ## name of snp <tab delim> output
     -o results                                        ## output directory
     --save_tree <prefix>                              ## prefix for CanSNPer2 tree output (pdf)
     --tmpdir /tmp/                                    ## Select tempdir default global tmp
